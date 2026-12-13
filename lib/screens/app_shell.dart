@@ -234,7 +234,7 @@ class _ProgressTabState extends State<ProgressTab> {
             const SizedBox(height: 8),
             Text('${faDigits((percent * 100).round().toString())}٪', style: const TextStyle(fontSize: 34, fontWeight: FontWeight.bold, color: Color(0xFF3F5941))),
             const SizedBox(height: 10),
-            ClipRRect(borderRadius: BorderRadius.circular(10), child: LinearProgressIndicator(value: percent, minHeight: 11, backgroundColor: Colors.white, color: seedGreen)),
+            ClipRRect(borderRadius: BorderRadius.circular(10), child: LinearProgressIndicator(value: percent.toDouble(), minHeight: 11, backgroundColor: Colors.white, color: seedGreen)),
             const SizedBox(height: 10),
             Text('${faDigits('$completed')} کار انجام‌شده از ${faDigits('$total')} کار ثبت‌شده', style: const TextStyle(color: Color(0xFF5C6E5B))),
           ])),
